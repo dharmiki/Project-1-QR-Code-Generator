@@ -14,11 +14,11 @@ const QRCodeGenerator = () => {
         return value.startsWith("http") ? value : `https://${value}`;
       case "contact":
         return `BEGIN:VCARD
-VERSION:3.0
-FN:${value.name || ""}
-TEL:${value.phone || ""}
-EMAIL:${value.email || ""}
-END:VCARD`;
+         VERSION:3.0
+         FN:${value.name || ""}
+         TEL:${value.phone || ""}
+         EMAIL:${value.email || ""}
+         END:VCARD`;
       case "sms":
         return `SMSTO:${value.number}:${value.message}`;
       case "email":
